@@ -47,8 +47,8 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration FROM .env FILE ---
-TOKEN = ('8675906139:AAEbCgSaIPb1FWqClFyHoKxeiNgw0hCXRxU')
-_owner_env = os.getenv('OWNER_ID') or os.getenv('ADMIN_ID') or '8838838354'
+TOKEN = ('9236894600:AAGWFw3BxDJbGAoybXLJyupHVB7l92jIyuo')
+_owner_env = os.getenv('OWNER_ID') or os.getenv('ADMIN_ID') or '8775841675'
 OWNER_ID = int(_owner_env)
 ADMIN_ID = int(os.getenv('ADMIN_ID') or OWNER_ID)
 YOUR_USERNAME = os.getenv('YOUR_USERNAME','W0LFG0NE')
