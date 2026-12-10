@@ -891,7 +891,7 @@ async def gameover_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     
     gameover_message = f"""
-{target} रंडीके दुनिया यही बोलेगी तेरी बहन •🔥⃝ʜᴏᴡʟᴇʀ♚/\~ 👑 बाप से सही chudi 🥵🔥
+{target} रंडीके दुनिया यही बोलेगी तेरी बहन •🔥⃝ʜᴏᴡʟᴇʀ♚/ 👑 बाप से सही chudi 🥵🔥
 
 𝐓ɪᴍᴇ : {current_time}
 𝐃ᴀʏ : {current_day}
