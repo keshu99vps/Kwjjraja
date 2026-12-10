@@ -24,15 +24,6 @@ if sys.platform.startswith("win"):
 # CONFIGURATION
 # ---------------------------
 TOKENS = [
-"8760039189:AAFU3aKvpma0cFQSPhoIk983WB8wv6wCo60" ,
-
-"8932139102:AAFBARgaxaJPwsohug2vwEB--G1Bc_5K4yY" ,
-
-"8745934668:AAFcfU_OuUaNduYaeHL5uYW92grTLjGpCRg" ,
-
-"8750768291:AAF_Uc4teiIFxp116nceepo4NUb84Z6hiDg" ,
-
-"8387727731:AAGULBJFxflqXPQSGmfN32_H_wUuSQ-IUtU" ,
 
 "7891922298:AAHi1tVKXT5v7tO8RWaK99exv2mHt55PyPI" ,
 
